@@ -8,9 +8,7 @@ An interactive Streamlit dashboard that helps users upload transaction data, aut
 
 \## Live App
 
-
-
-Live app link will go here after deployment.
+https://budget-expense-analyzer-sql-xnqmgxa7nckddabcjkekrt.streamlit.app/.
 
 
 
